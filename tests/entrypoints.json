@@ -1,38 +1,33 @@
 {
-  "entrypoints": {
+  "isProd": true,
+  "devServer": null,
+  "publicPath": "/dist/",
+  "entryPoints": {
     "main": {
       "js": [
-        "vendors.js",
-        "main.js"
-      ],
-      "js.map": [
-        "vendors.js.map",
-        "main.js.map"
+        "dist/main.js",
+        "dist/runtime.js"
       ],
       "css": [
-        "main.css"
+        "dist/main.css"
+      ],
+      "preload": [
+        "dist/vendors.js"
+      ],
+      "dynamic": [
+        "dist/lazy.js"
       ]
     },
     "nocss": {
       "js": [
-        "nocss.js"
-      ]
+        "dist/nocss.js"
+      ],
+      "preload": [],
+      "dynamic": []
     }
   },
-  "main.js": {
-    "src": "main.js",
-    "integrity": "hash-main"
-  },
-  "main.js.map": {
-    "src": "main.js.map",
-    "integrity": "hash-main-map"
-  },
-  "publicPath": "/dist/",
-  "vendors.js": {
-    "src": "vendors.js"
-  },
-  "vendors.js.map": {
-    "src": "vendors.js.map",
-    "integrity": "hash-vendors-map"
+  "integrity": {
+    "dist/main.js": "hash-main",
+    "dist/vendors.js": "hash-vendors"
   }
 }

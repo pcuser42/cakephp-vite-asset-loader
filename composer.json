@@ -1,6 +1,6 @@
 {
-    "name": "pcuser42/cakephp-webpack-asset-loader",
-    "description": "CakePHP plugin for loading Webpack entrypoint assets from entrypoints.json.",
+    "name": "pcuser42/cakephp-vite-asset-loader",
+    "description": "CakePHP plugin for loading Vite assets from a Symfony Reprise entrypoints.json.",
     "type": "cakephp-plugin",
     "license": "MIT",
     "authors": [
@@ -16,8 +16,8 @@
         }
     ],
     "support": {
-        "issues": "https://github.com/pcuser42/cakephp-webpack-asset-loader/issues",
-        "source": "https://github.com/pcuser42/cakephp-webpack-asset-loader"
+        "issues": "https://github.com/pcuser42/cakephp-vite-asset-loader/issues",
+        "source": "https://github.com/pcuser42/cakephp-vite-asset-loader"
     },
     "require": {
         "php": ">=8.3",
@@ -29,12 +29,12 @@
     },
     "autoload": {
         "psr-4": {
-            "Pcuser42\\WebpackAssetLoader\\": "src/"
+            "Pcuser42\\ViteAssetLoader\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Pcuser42\\WebpackAssetLoader\\Test\\": "tests/",
+            "Pcuser42\\ViteAssetLoader\\Test\\": "tests/",
             "Cake\\Test\\": "vendor/cakephp/cakephp/tests/"
         }
     }

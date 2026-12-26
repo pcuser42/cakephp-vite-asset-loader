@@ -6,7 +6,7 @@
   </php>
   <!-- Add any additional test suites you want to run here -->
   <testsuites>
-    <testsuite name="WebpackAssetLoader">
+    <testsuite name="ViteAssetLoader">
       <directory>tests/TestCase/</directory>
     </testsuite>
   </testsuites>
